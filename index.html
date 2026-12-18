@@ -124,6 +124,7 @@ section{padding:clamp(4rem,8vw,7rem) clamp(1.5rem,4vw,3rem)}
 .tag-banking{background:var(--tag1-bg);color:var(--tag1-text);border-color:var(--tag1-border)}
 .tag-health{background:var(--tag2-bg);color:var(--tag2-text);border-color:var(--tag2-border)}
 .tag-prop{background:var(--tag3-bg);color:var(--tag3-text);border-color:var(--tag3-border)}
+.tag-tech{background:var(--accent-light);color:var(--accent);border-color:var(--border)}
 .tag-neutral{background:var(--bg3);color:var(--text3);border-color:var(--border)}
 .case-body{padding:1rem 2rem 2rem}
 .case-body h3{font-family:'DM Serif Display',serif;font-size:1.3rem;margin-bottom:1.25rem;letter-spacing:-0.01em;line-height:1.3}
@@ -160,7 +161,7 @@ section{padding:clamp(4rem,8vw,7rem) clamp(1.5rem,4vw,3rem)}
 .contact-method h4{font-size:0.75rem;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;color:var(--text3);margin-bottom:0.3rem}
 .contact-method a,.contact-method p{font-size:0.9rem;color:var(--text2)}
 .contact-method a:hover{color:var(--accent)}
-.social-row{display:flex;justify-content:center;gap:0.6rem;margin-top:2rem}
+.social-row{display:flex;justify-content:center;gap:0.6rem;margin-top:2rem;flex-wrap:wrap}
 .social-pill{display:inline-flex;align-items:center;gap:0.4rem;padding:0.55rem 1.1rem;border-radius:8px;font-size:0.82rem;font-weight:400;border:1px solid var(--border);color:var(--text2);transition:all 0.25s ease;background:var(--bg2)}
 .social-pill:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-light)}
 .social-pill svg{width:15px;height:15px}
@@ -209,14 +210,14 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
     <div>
       <p class="hero-eyebrow">Management Consulting Analyst &middot; Data Scientist &middot; Builder & Problem Solver</p>
       <h1>I turn complex problems into <em>clear decisions</em></h1>
-      <p class="hero-desc">Management Consulting Analyst at Accenture, supporting Contact Center Transformation. Prior experience as a Data Scientist at Kyndryl Malaysia, delivering AI-driven solutions for banking and healthcare clients. Currently pursuing a Master in Data Science at Universiti Malaya.</p>
+      <p class="hero-desc">Management Consulting Analyst at Accenture, building Google Cloud agentic AI solutions across an enterprise agent platform, client demos and contact center transformation. Previously a Data Scientist at Kyndryl Malaysia, delivering AI-driven solutions for banking and healthcare clients. Currently pursuing a Master in Data Science at Universiti Malaya.</p>
       <div class="hero-stats">
         <div>
-          <div class="hero-stat-num" data-count="3">0</div>
+          <div class="hero-stat-num" data-count="6">0</div>
           <div class="hero-stat-label">Client engagements</div>
         </div>
         <div>
-          <div class="hero-stat-num" data-count="11">0</div>
+          <div class="hero-stat-num" data-count="13">0</div>
           <div class="hero-stat-label">Certifications</div>
         </div>
       </div>
@@ -236,7 +237,7 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
       <div class="hero-photo-frame">
         <img src="./assets/photo.jpg" alt="Iqbal Zulsafari">
       </div>
-      <div class="hero-float-card c1"><b>GCP ML Engineer</b> <span>&middot; Google Certified</span></div>
+      <div class="hero-float-card c1"><b>Gemini Enterprise FDE</b> <span>&middot; Google Certified</span></div>
       <div class="hero-float-card c2"><b>UM</b> <span>&middot; CGPA 4.00</span></div>
     </div>
   </div>
@@ -260,12 +261,12 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
       <p>Experienced in requirements gathering, feasibility analysis, and presenting complex findings to senior decision-makers who need clarity, not jargon.</p>
     </div>
     <div class="about-card">
-      <h3>Conversational AI & CCaaS</h3>
-      <p>Currently building expertise in Contact Center as a Service transformation, agentic AI, and CX Agent architecture on the Google CCAI team.</p>
+      <h3>Agentic AI & customer experience</h3>
+      <p>Building agentic AI on Google Cloud at Accenture, from CX Agent Studio and Agent Assist demos to an enterprise agent platform built on Google ADK and MCP, plus contact center reporting.</p>
     </div>
     <div class="about-card">
       <h3>Technical breadth</h3>
-      <p>Python, SQL, Azure, GCP, FastAPI, ML frameworks. Google Cloud Certified Professional Machine Learning Engineer. I prototype fast and communicate what I've built even faster.</p>
+      <p>Python, SQL, Azure, GCP, FastAPI, ML frameworks. Google Cloud Certified Professional Machine Learning Engineer and Gemini Enterprise Forward Deployed Engineer. I prototype fast and communicate what I've built even faster.</p>
     </div>
   </div>
 </div>
@@ -438,6 +439,145 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
       </div>
     </div>
 
+    <div class="case-card reveal">
+      <div class="case-top">
+        <span class="case-num">04</span>
+        <div class="case-tags">
+          <span class="tag tag-tech">Logistics & Customer Service</span>
+          <span class="tag tag-neutral">Accenture &middot; 2026</span>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3>Building a multi-agent customer assistant that answers from the client's own knowledge</h3>
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Situation</h4>
+            <p>A logistics client wanted to see how a multi-agent customer assistant could handle re-delivery, general enquiries, tracking help and pricing across both chat and voice, grounded in its own customer service content rather than generic answers.</p>
+          </div>
+          <div class="case-block">
+            <h4>Approach</h4>
+            <ul>
+              <li>Owned the re-delivery agent, general enquiries agent, tracking instructions and knowledge base end-to-end</li>
+              <li>Challenged and redesigned the letters and parcels pricing flow, replacing weight input with an adjustable rate card and aligning chat and voice</li>
+              <li>Built voice callbacks so cards are spoken naturally and widgets trigger right after tool results</li>
+              <li>Built the knowledge ingestion pipeline from scratch (91 pages and 494 screenshots processed via Gemini into 441 domain-tagged documents), with privacy scanning and masking of personal data</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Impact</h4>
+            <p>Tested retrieval against a 45-question set: the correct document ranked in the top 3 for 40 of 43 scored questions and in the top 5 for 42 of 43. Personal data was masked before anything reached the knowledge base.</p>
+          </div>
+        </div>
+        <div class="case-tools">
+          <span>Google CX Agent Studio</span><span>Gemini</span><span>Voice & chat</span><span>Retrieval testing</span><span>Data privacy</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card reveal">
+      <div class="case-top">
+        <span class="case-num">05</span>
+        <div class="case-tags">
+          <span class="tag tag-tech">Retail</span>
+          <span class="tag tag-neutral">Accenture &middot; Sep 2026 – Present</span>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3>Hardening an enterprise AI agent platform</h3>
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Situation</h4>
+            <p>A regional retail client runs an AI agent platform on Google Cloud, with agent runtimes, MCP services, CI/CD and evaluations shared across many agents. Two security reviews had raised findings, agent releases still needed a manual step, and agents could write to live systems.</p>
+          </div>
+          <div class="case-block">
+            <h4>Approach</h4>
+            <ul>
+              <li>Delivered fixes and enhancements to hardening four shared Python packages and the evaluation toolkit</li>
+              <li>Made sensitive-data protection stricter, kept credentials out of monitoring logs, and changed eval scoring so an unscorable case counts as the worst score</li>
+              <li>Automated the Gemini Enterprise version update inside the deploy workflow</li>
+              <li>Rolled out a typed confirmation gate on write-action MCP tools one environment at a time, checking Datadog first and documenting a rollback at each step</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Impact</h4>
+            <p>Closed the findings from both security reviews, removed a manual release step, and stopped a failing agent from passing a quality gate. Write actions now require explicit confirmation across sandbox, stage and live, and I support live agents as second-line support.</p>
+          </div>
+        </div>
+        <div class="case-tools">
+          <span>Python</span><span>Google ADK</span><span>MCP</span><span>Cloud Run</span><span>Vertex AI Agent Engine</span><span>Gemini Enterprise</span><span>GitHub Actions</span><span>Datadog</span><span>Okta/OAuth</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card reveal">
+      <div class="case-top">
+        <span class="case-num">06</span>
+        <div class="case-tags">
+          <span class="tag tag-tech">Transportation Infrastructure</span>
+          <span class="tag tag-neutral">Accenture &middot; 2026</span>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3>Turning contact center data into reports the business can use</h3>
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Situation</h4>
+            <p>A US-based transportation infrastructure client was moving its contact center to Google CCAI and needed clearer operational visibility into its IVR/virtual agent and Agent Assist platforms.</p>
+          </div>
+          <div class="case-block">
+            <h4>Approach</h4>
+            <ul>
+              <li>Ran stakeholder workshops to define the reporting requirements and KPIs for IVR/VA and Agent Assist</li>
+              <li>Validated priorities, data availability and success criteria with the business</li>
+              <li>Designed and deployed the resulting reports, dashboards and alerts</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Impact</h4>
+            <p>Gave the client's business and operations teams reports, dashboards and alerts built around KPIs they had defined themselves, as part of a wider CCaaS transformation.</p>
+          </div>
+        </div>
+        <div class="case-tools">
+          <span>Google CCAI</span><span>IVR/VA</span><span>Agent Assist</span><span>KPI design</span><span>Dashboards</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card reveal">
+      <div class="case-top">
+        <span class="case-num">07</span>
+        <div class="case-tags">
+          <span class="tag tag-banking">Banking & Financial Services</span>
+          <span class="tag tag-neutral">Accenture &middot; 2026</span>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3>Finding out how a banking CX agent fails before a customer does</h3>
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Situation</h4>
+            <p>A banking CX agent demo on Google's Customer Engagement Suite looked convincing, but it covered authentication, account opening, core banking and routing, and nobody had yet tested how it behaves when things go wrong.</p>
+          </div>
+          <div class="case-block">
+            <h4>Approach</h4>
+            <ul>
+              <li>Owned end-to-end manual QA across 60+ structured test cases</li>
+              <li>Surfaced critical findings: a non-functional authentication lock that let flagged accounts through, an agent fabricating success after every tool call failed, a tool-call deadlock blocking identity verification, and schema mismatches traced to a failed wire transfer</li>
+              <li>Built a five-page Looker Studio dashboard on BigQuery over 820 synthetic interactions</li>
+              <li>Found and fixed an aggregation error where daily averages were being re-averaged</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Impact</h4>
+            <p>Replaced "it works in the demo" with a defect list traced to root causes. After the data layer was rebuilt on counts and sums, the dashboard's headline KPIs were validated directly against BigQuery.</p>
+          </div>
+        </div>
+        <div class="case-tools">
+          <span>Google GECX</span><span>CX Agent Studio</span><span>BigQuery</span><span>Looker Studio</span><span>Manual QA</span>
+        </div>
+      </div>
+    </div>
+
   </div>
 </div>
 </section>
@@ -449,6 +589,14 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
     <h2 class="section-title">Certifications earned</h2>
   </div>
   <div class="cert-list reveal">
+    <div class="cert-item">
+      <img src="./assets/badges/gemini-fde.png" alt="Google" style="width:36px;height:36px;border-radius:8px;object-fit:contain">
+      <div class="cert-text">
+        <h4>Gemini Enterprise Forward Deployed Engineer</h4>
+        <p>Google Cloud &middot; Nov 2026</p>
+        <a href="https://www.credly.com/badges/04dd3a93-1568-4fa1-85ab-81ec9967799d/linked_in_profile" target="_blank">Verify ↗</a>
+      </div>
+    </div>
     <div class="cert-item">
       <img src="./assets/badges/gemini-agent-dev.png" alt="Google" style="width:36px;height:36px;border-radius:8px;object-fit:contain">
       <div class="cert-text">
@@ -463,6 +611,14 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
         <h4>Certified Partner Specialist: Gemini Enterprise Deployment</h4>
         <p>Google Cloud &middot; Sep 2026</p>
         <a href="https://www.credly.com/badges/5d29c841-66cd-40cf-93a2-8760583e7de2/linked_in_profile" target="_blank">Verify ↗</a>
+      </div>
+    </div>
+    <div class="cert-item">
+      <img src="./assets/badges/nice-ncae.png" alt="NiCE" style="width:36px;height:36px;border-radius:8px;object-fit:contain">
+      <div class="cert-text">
+        <h4>NiCE Cognigy Associate: NCAE (NiCE Certified AI Engineer)</h4>
+        <p>NiCE &middot; Nov 2026</p>
+        <a href="https://www.credly.com/badges/d86dda6e-cc17-466e-abd8-4fff9262ac44/linked_in_profile" target="_blank">Verify ↗</a>
       </div>
     </div>
     <div class="cert-item">
@@ -580,6 +736,10 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
     <a href="https://github.com/iqbalzulsafari" target="_blank" class="social-pill">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
       GitHub
+    </a>
+    <a href="https://www.credly.com/users/iqbal-zulsafari" target="_blank" class="social-pill">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12l-2.44-2.79.34-3.69-3.61-.82-1.89-3.2L12 2.96 8.6 1.5 6.71 4.69 3.1 5.5l.34 3.7L1 12l2.44 2.79-.34 3.7 3.61.82L8.6 22.5l3.4-1.47 3.4 1.46 1.89-3.19 3.61-.82-.34-3.69L23 12zm-12.91 4.72l-3.8-3.81 1.48-1.48 2.32 2.33 5.85-5.87 1.48 1.48-7.33 7.35z"/></svg>
+      Credly
     </a>
     <a href="mailto:iqbalzulsafari02@gmail.com" class="social-pill">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
