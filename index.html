@@ -217,7 +217,7 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
           <div class="hero-stat-label">Client engagements</div>
         </div>
         <div>
-          <div class="hero-stat-num" data-count="13">0</div>
+          <div class="hero-stat-num" data-count="14">0</div>
           <div class="hero-stat-label">Certifications</div>
         </div>
       </div>
@@ -333,38 +333,37 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
     <p class="section-desc">Each framed as the consulting case it was — situation, approach, and what changed because of the work.</p>
   </div>
   <div class="case-list">
-
     <div class="case-card reveal">
       <div class="case-top">
         <span class="case-num">01</span>
         <div class="case-tags">
-          <span class="tag tag-banking">Banking & Financial Services</span>
-          <span class="tag tag-neutral">Kyndryl &middot; 2025</span>
+          <span class="tag tag-tech">Retail</span>
+          <span class="tag tag-neutral">Accenture &middot; Sep 2026 – Present</span>
         </div>
       </div>
       <div class="case-body">
-        <h3>Automating loan application review with AI</h3>
+        <h3>Hardening an enterprise AI agent platform</h3>
         <div class="case-grid">
           <div class="case-block">
             <h4>Situation</h4>
-            <p>A local Malaysian bank's auto-financing loan applications were submitted by partner officers via email with attached documents (NRIC, payslips, bank statements). Bank officers had to manually review each email, open every attachment, and key customer details into the loan origination system — a slow, error-prone process.</p>
+            <p>A regional retail client runs an AI agent platform on Google Cloud, with agent runtimes, MCP services, CI/CD and evaluations shared across many agents. Two security reviews had raised findings, agent releases still needed a manual step, and agents could write to live systems.</p>
           </div>
           <div class="case-block">
             <h4>Approach</h4>
             <ul>
-              <li>Participated in client requirement gathering to scope the AI email processing solution</li>
-              <li>Assisted in designing the Azure architecture (Document Intelligence, Logic Apps, Blob Storage, Functions)</li>
-              <li>Contributed to building document classification, OCR/NLP data extraction, and a cross-validation engine</li>
-              <li>Built audit trail reporting with extracted fields, mismatches, and confidence scores</li>
+              <li>Delivered fixes and enhancements hardening four shared Python packages and the evaluation toolkit</li>
+              <li>Made sensitive-data protection stricter, kept credentials out of monitoring logs, and changed eval scoring so an unscorable case counts as the worst score</li>
+              <li>Automated the Gemini Enterprise version update inside the deploy workflow</li>
+              <li>Rolled out a typed confirmation gate on write-action MCP tools one environment at a time, checking Datadog first and documenting a rollback at each step</li>
             </ul>
           </div>
           <div class="case-block">
             <h4>Impact</h4>
-            <p>Delivered a working PoC that automates document classification, data extraction, and cross-validation of customer details — enabling loan officers to focus only on exception handling. Designed to reduce processing time, manual errors, and improve approval consistency.</p>
+            <p>Closed the findings from both security reviews, removed a manual release step, and stopped a failing agent from passing a quality gate. Write actions now require explicit confirmation across sandbox, stage and live, and I support live agents as second-line support.</p>
           </div>
         </div>
         <div class="case-tools">
-          <span>Azure Document Intelligence</span><span>Azure Logic Apps</span><span>Azure Functions</span><span>Python</span><span>OCR/NLP</span><span>Agile</span>
+          <span>Python</span><span>Google ADK</span><span>MCP</span><span>Cloud Run</span><span>Vertex AI Agent Engine</span><span>Gemini Enterprise</span><span>GitHub Actions</span><span>Datadog</span><span>Okta/OAuth</span>
         </div>
       </div>
     </div>
@@ -372,76 +371,6 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
     <div class="case-card reveal">
       <div class="case-top">
         <span class="case-num">02</span>
-        <div class="case-tags">
-          <span class="tag tag-health">Healthcare & Life Sciences</span>
-          <span class="tag tag-neutral">Kyndryl &middot; 2025</span>
-        </div>
-      </div>
-      <div class="case-body">
-        <h3>Automating clinical genomics reporting with AI</h3>
-        <div class="case-grid">
-          <div class="case-block">
-            <h4>Situation</h4>
-            <p>Clinical variant interpreters were manually reviewing multiple public sources (PubMed, ClinVar, dbSNP, FDA, clinical trials) to identify variant evidence. Existing tools provided inconsistent literature synthesis and required costly full-suite subscriptions, wasting time and budget.</p>
-          </div>
-          <div class="case-block">
-            <h4>Approach</h4>
-            <ul>
-              <li>Contributed to building the report verification module on Google Cloud Platform (Cloud Run, BigQuery, Vertex AI)</li>
-              <li>Developed tier validation, variant interpretation checks, and mutation detection flags with human-in-the-loop indicators</li>
-              <li>Implemented structured logging with unique identifiers for traceability across concurrent modules</li>
-              <li>Helped resolve report generation bottlenecks through worker provisioning</li>
-            </ul>
-          </div>
-          <div class="case-block">
-            <h4>Impact</h4>
-            <p>Reduced clinician verification time through automated literature summarization with clear flags for expert review. Delivered client-specific customized reports. Achieved ~90% cost reduction compared to traditional interpreter tool subscriptions.</p>
-          </div>
-        </div>
-        <div class="case-tools">
-          <span>Python</span><span>GCP Cloud Run</span><span>BigQuery</span><span>Vertex AI</span><span>Cloud SQL</span><span>Cloud Bigtable</span><span>Cloud Functions</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="case-card reveal">
-      <div class="case-top">
-        <span class="case-num">03</span>
-        <div class="case-tags">
-          <span class="tag tag-prop">Property Technology</span>
-          <span class="tag tag-neutral">UM × SkyWorld Development &middot; 2024–25</span>
-        </div>
-      </div>
-      <div class="case-body">
-        <h3>Turning customer chatter into structured business intelligence</h3>
-        <div class="case-grid">
-          <div class="case-block">
-            <h4>Situation</h4>
-            <p>SkyWorld Development Berhad, a leading Malaysian developer, needed a scalable way to handle multilingual customer queries and extract structured sentiment data to inform strategy. A university-industry collaboration.</p>
-          </div>
-          <div class="case-block">
-            <h4>Approach</h4>
-            <ul>
-              <li>Ran stakeholder analysis to define chatbot scope and sentiment framework</li>
-              <li>Engineered hierarchical sentiment models aligned with business classification tiers</li>
-              <li>Designed modular FastAPI + MultiLLM architecture for multilingual support (Malay, Chinese, English)</li>
-              <li>Trained models with Hugging Face pipelines, meeting accuracy KPIs</li>
-            </ul>
-          </div>
-          <div class="case-block">
-            <h4>Impact</h4>
-            <p>Delivered a working multilingual prototype with integrated sentiment analytics. Modular architecture ensured the client could maintain and extend it independently after handover.</p>
-          </div>
-        </div>
-        <div class="case-tools">
-          <span>Python</span><span>FastAPI</span><span>mBERT</span><span>SeaLLM</span><span>Hugging Face</span><span>Streamlit</span><span>MySQL</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="case-card reveal">
-      <div class="case-top">
-        <span class="case-num">04</span>
         <div class="case-tags">
           <span class="tag tag-tech">Logistics & Customer Service</span>
           <span class="tag tag-neutral">Accenture &middot; 2026</span>
@@ -476,42 +405,42 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
 
     <div class="case-card reveal">
       <div class="case-top">
-        <span class="case-num">05</span>
+        <span class="case-num">03</span>
         <div class="case-tags">
-          <span class="tag tag-tech">Retail</span>
-          <span class="tag tag-neutral">Accenture &middot; Sep 2026 – Present</span>
+          <span class="tag tag-banking">Banking & Financial Services</span>
+          <span class="tag tag-neutral">Accenture &middot; 2026</span>
         </div>
       </div>
       <div class="case-body">
-        <h3>Hardening an enterprise AI agent platform</h3>
+        <h3>Finding out how a banking CX agent fails before a customer does</h3>
         <div class="case-grid">
           <div class="case-block">
             <h4>Situation</h4>
-            <p>A regional retail client runs an AI agent platform on Google Cloud, with agent runtimes, MCP services, CI/CD and evaluations shared across many agents. Two security reviews had raised findings, agent releases still needed a manual step, and agents could write to live systems.</p>
+            <p>A banking CX agent demo on Google's Customer Engagement Suite looked convincing, but it covered authentication, account opening, core banking and routing, and nobody had yet tested how it behaves when things go wrong.</p>
           </div>
           <div class="case-block">
             <h4>Approach</h4>
             <ul>
-              <li>Delivered fixes and enhancements to hardening four shared Python packages and the evaluation toolkit</li>
-              <li>Made sensitive-data protection stricter, kept credentials out of monitoring logs, and changed eval scoring so an unscorable case counts as the worst score</li>
-              <li>Automated the Gemini Enterprise version update inside the deploy workflow</li>
-              <li>Rolled out a typed confirmation gate on write-action MCP tools one environment at a time, checking Datadog first and documenting a rollback at each step</li>
+              <li>Owned end-to-end manual QA across 60+ structured test cases</li>
+              <li>Surfaced critical findings: a non-functional authentication lock that let flagged accounts through, an agent fabricating success after every tool call failed, a tool-call deadlock blocking identity verification, and schema mismatches traced to a failed wire transfer</li>
+              <li>Built a five-page Looker Studio dashboard on BigQuery over 820 synthetic interactions</li>
+              <li>Found and fixed an aggregation error where daily averages were being re-averaged</li>
             </ul>
           </div>
           <div class="case-block">
             <h4>Impact</h4>
-            <p>Closed the findings from both security reviews, removed a manual release step, and stopped a failing agent from passing a quality gate. Write actions now require explicit confirmation across sandbox, stage and live, and I support live agents as second-line support.</p>
+            <p>Replaced "it works in the demo" with a defect list traced to root causes. After the data layer was rebuilt on counts and sums, the dashboard's headline KPIs were validated directly against BigQuery.</p>
           </div>
         </div>
         <div class="case-tools">
-          <span>Python</span><span>Google ADK</span><span>MCP</span><span>Cloud Run</span><span>Vertex AI Agent Engine</span><span>Gemini Enterprise</span><span>GitHub Actions</span><span>Datadog</span><span>Okta/OAuth</span>
+          <span>Google GECX</span><span>CX Agent Studio</span><span>BigQuery</span><span>Looker Studio</span><span>Manual QA</span>
         </div>
       </div>
     </div>
 
     <div class="case-card reveal">
       <div class="case-top">
-        <span class="case-num">06</span>
+        <span class="case-num">04</span>
         <div class="case-tags">
           <span class="tag tag-tech">Transportation Infrastructure</span>
           <span class="tag tag-neutral">Accenture &middot; 2026</span>
@@ -545,35 +474,105 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
 
     <div class="case-card reveal">
       <div class="case-top">
-        <span class="case-num">07</span>
+        <span class="case-num">05</span>
         <div class="case-tags">
           <span class="tag tag-banking">Banking & Financial Services</span>
-          <span class="tag tag-neutral">Accenture &middot; 2026</span>
+          <span class="tag tag-neutral">Kyndryl &middot; 2025</span>
         </div>
       </div>
       <div class="case-body">
-        <h3>Finding out how a banking CX agent fails before a customer does</h3>
+        <h3>Automating loan application review with AI</h3>
         <div class="case-grid">
           <div class="case-block">
             <h4>Situation</h4>
-            <p>A banking CX agent demo on Google's Customer Engagement Suite looked convincing, but it covered authentication, account opening, core banking and routing, and nobody had yet tested how it behaves when things go wrong.</p>
+            <p>A local Malaysian bank's auto-financing loan applications were submitted by partner officers via email with attached documents (NRIC, payslips, bank statements). Bank officers had to manually review each email, open every attachment, and key customer details into the loan origination system — a slow, error-prone process.</p>
           </div>
           <div class="case-block">
             <h4>Approach</h4>
             <ul>
-              <li>Owned end-to-end manual QA across 60+ structured test cases</li>
-              <li>Surfaced critical findings: a non-functional authentication lock that let flagged accounts through, an agent fabricating success after every tool call failed, a tool-call deadlock blocking identity verification, and schema mismatches traced to a failed wire transfer</li>
-              <li>Built a five-page Looker Studio dashboard on BigQuery over 820 synthetic interactions</li>
-              <li>Found and fixed an aggregation error where daily averages were being re-averaged</li>
+              <li>Participated in client requirement gathering to scope the AI email processing solution</li>
+              <li>Assisted in designing the Azure architecture (Document Intelligence, Logic Apps, Blob Storage, Functions)</li>
+              <li>Contributed to building document classification, OCR/NLP data extraction, and a cross-validation engine</li>
+              <li>Built audit trail reporting with extracted fields, mismatches, and confidence scores</li>
             </ul>
           </div>
           <div class="case-block">
             <h4>Impact</h4>
-            <p>Replaced "it works in the demo" with a defect list traced to root causes. After the data layer was rebuilt on counts and sums, the dashboard's headline KPIs were validated directly against BigQuery.</p>
+            <p>Delivered a working PoC that automates document classification, data extraction, and cross-validation of customer details — enabling loan officers to focus only on exception handling. Designed to reduce processing time, manual errors, and improve approval consistency.</p>
           </div>
         </div>
         <div class="case-tools">
-          <span>Google GECX</span><span>CX Agent Studio</span><span>BigQuery</span><span>Looker Studio</span><span>Manual QA</span>
+          <span>Azure Document Intelligence</span><span>Azure Logic Apps</span><span>Azure Functions</span><span>Python</span><span>OCR/NLP</span><span>Agile</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card reveal">
+      <div class="case-top">
+        <span class="case-num">06</span>
+        <div class="case-tags">
+          <span class="tag tag-health">Healthcare & Life Sciences</span>
+          <span class="tag tag-neutral">Kyndryl &middot; 2025</span>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3>Automating clinical genomics reporting with AI</h3>
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Situation</h4>
+            <p>Clinical variant interpreters were manually reviewing multiple public sources (PubMed, ClinVar, dbSNP, FDA, clinical trials) to identify variant evidence. Existing tools provided inconsistent literature synthesis and required costly full-suite subscriptions, wasting time and budget.</p>
+          </div>
+          <div class="case-block">
+            <h4>Approach</h4>
+            <ul>
+              <li>Contributed to building the report verification module on Google Cloud Platform (Cloud Run, BigQuery, Vertex AI)</li>
+              <li>Developed tier validation, variant interpretation checks, and mutation detection flags with human-in-the-loop indicators</li>
+              <li>Implemented structured logging with unique identifiers for traceability across concurrent modules</li>
+              <li>Helped resolve report generation bottlenecks through worker provisioning</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Impact</h4>
+            <p>Reduced clinician verification time through automated literature summarization with clear flags for expert review. Delivered client-specific customized reports. Achieved ~90% cost reduction compared to traditional interpreter tool subscriptions.</p>
+          </div>
+        </div>
+        <div class="case-tools">
+          <span>Python</span><span>GCP Cloud Run</span><span>BigQuery</span><span>Vertex AI</span><span>Cloud SQL</span><span>Cloud Bigtable</span><span>Cloud Functions</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card reveal">
+      <div class="case-top">
+        <span class="case-num">07</span>
+        <div class="case-tags">
+          <span class="tag tag-prop">Property Technology</span>
+          <span class="tag tag-neutral">UM × SkyWorld Development &middot; 2024–25</span>
+        </div>
+      </div>
+      <div class="case-body">
+        <h3>Turning customer chatter into structured business intelligence</h3>
+        <div class="case-grid">
+          <div class="case-block">
+            <h4>Situation</h4>
+            <p>SkyWorld Development Berhad, a leading Malaysian developer, needed a scalable way to handle multilingual customer queries and extract structured sentiment data to inform strategy. A university-industry collaboration.</p>
+          </div>
+          <div class="case-block">
+            <h4>Approach</h4>
+            <ul>
+              <li>Ran stakeholder analysis to define chatbot scope and sentiment framework</li>
+              <li>Engineered hierarchical sentiment models aligned with business classification tiers</li>
+              <li>Designed modular FastAPI + MultiLLM architecture for multilingual support (Malay, Chinese, English)</li>
+              <li>Trained models with Hugging Face pipelines, meeting accuracy KPIs</li>
+            </ul>
+          </div>
+          <div class="case-block">
+            <h4>Impact</h4>
+            <p>Delivered a working multilingual prototype with integrated sentiment analytics. Modular architecture ensured the client could maintain and extend it independently after handover.</p>
+          </div>
+        </div>
+        <div class="case-tools">
+          <span>Python</span><span>FastAPI</span><span>mBERT</span><span>SeaLLM</span><span>Hugging Face</span><span>Streamlit</span><span>MySQL</span>
         </div>
       </div>
     </div>
@@ -589,6 +588,14 @@ footer{text-align:center;padding:2.5rem;font-size:0.75rem;color:var(--text4);bor
     <h2 class="section-title">Certifications earned</h2>
   </div>
   <div class="cert-list reveal">
+    <div class="cert-item">
+      <img src="./assets/badges/google-data-analytics.png" alt="Google" style="width:36px;height:36px;border-radius:8px;object-fit:contain">
+      <div class="cert-text">
+        <h4>Google Cloud Data Analytics Certificate</h4>
+        <p>Google Cloud &middot; Dec 2026</p>
+        <a href="https://www.credly.com/badges/edb15beb-cac3-45f8-ad93-f2303f8fce4d/linked_in_profile" target="_blank">Verify ↗</a>
+      </div>
+    </div>
     <div class="cert-item">
       <img src="./assets/badges/gemini-fde.png" alt="Google" style="width:36px;height:36px;border-radius:8px;object-fit:contain">
       <div class="cert-text">
